@@ -21,7 +21,7 @@ endobj
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Parent 2 0 R
 /Resources <<
-/Font 17 0 R
+/Font 15 0 R
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
 /Rotate 0
@@ -162,7 +162,7 @@ endobj
 endobj
 14 0 obj
 <<
-/Length 14385
+/Length 14394
 >>
 stream
 q 1 0 0 1 0 20 cm
@@ -218,7 +218,7 @@ q
 1 0 0 1 46 698.5898 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 23.8 Tm /F3+0 9.5 Tf 11.1 TL (Entry-level Data Analyst with 6 end-to-end projects in Power BI, SQL, Excel, Python, and Tableau. Skilled in data cleaning, KPI) Tj T* (dashboards, and turning raw data into business insights. Built a churn-prediction model \(84.2% ROC-AUC\) and a six-page HR) Tj T* (attrition dashboard. Microsoft-certified in Power BI and Fabric.) Tj T* ET
+BT 1 0 0 1 0 23.8 Tm /F3+0 9.5 Tf 11.1 TL (Entry-level Data Analyst with 6 end-to-end projects in Power BI, SQL, Excel, Python, and Tableau. Skilled in data cleaning, KPI) Tj T* (dashboards, and turning raw data into business insights. Built a churn-prediction model \(84.2% ROC-AUC\) and a six-page HR) Tj T* (attrition dashboard. Completed Microsoft training in Power BI and Fabric.) Tj T* ET
 Q
 Q
 q
@@ -718,604 +718,53 @@ endstream
 endobj
 15 0 obj
 <<
-/Length 13369
+/F1 16 0 R
+/F1-0 17 0 R
+/F2+0 18 0 R
+/F2+0-0 22 0 R
+/F3+0 26 0 R
+/F4+0 30 0 R
 >>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 46 785.8898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 3 Tm 182.401 0 Td /F2+0 19 Tf 22 TL (SREELAKSHMI P S) Tj T* -182.401 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 773.8898 cm
-q
-BT 1 0 0 1 0 1.8 Tm 86.34102 0 Td 12 TL 0 0 0 rg /F2+0 10.2 Tf 12 TL (Junior Data Analyst | MIS & Reporting | Power BI, SQL, Excel, Python, Tableau) Tj T* -86.34102 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 763.2898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.8 Tm 67.92061 0 Td /F3+0 8.8 Tf 10.6 TL (Kochi, Kerala | Open to relocate anywhere in India | sreelakshmips787@gmail.com | +91 97454 85988) Tj T* -67.92061 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 752.6898 cm
-q
-.019608 .388235 .756863 RG
-n 73.83526 .7 m 232.2653 .7 l S
-n 240.2962 .7 m 335.8071 .7 l S
-n 343.838 .7 m 429.4403 .7 l S
-BT 1 0 0 1 0 1.8 Tm 73.83526 0 Td 10.6 TL .019608 .388235 .756863 rg /F3+0 8.8 Tf 10.6 TL (linkedin.com/in/sreelakshmi-p-s-7b7893305) Tj 0 0 0 rg ( | ) Tj .019608 .388235 .756863 rg (github.com/sreelkshme-ps) Tj 0 0 0 rg ( | ) Tj .019608 .388235 .756863 rg (sreelkshme-ps.github.io) Tj T* -73.83526 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 736.1898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 734.3898 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 698.5898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 23.8 Tm /F3+0 9.5 Tf 11.1 TL (Entry-level Data Analyst with 6 end-to-end projects in Power BI, SQL, Excel, Python, and Tableau. Skilled in data cleaning, KPI) Tj T* (dashboards, and turning raw data into business insights. Built a churn-prediction model \(84.2% ROC-AUC\) and a six-page HR) Tj T* (attrition dashboard. Microsoft-certified in Power BI and Fabric.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 682.0898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 680.2898 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 666.6898 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Visualization & BI:) Tj /F3+0 9.5 Tf 11.1 TL ( Power BI Dashboards \(DAX, Power Query\), Tableau, Excel Pivot Tables, KPI Dashboards, Data Storytelling) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 644.4898 cm
-q
-BT 1 0 0 1 0 12.7 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Databases & Programming:) Tj /F3+0 9.5 Tf 11.1 TL ( SQL \(MySQL: joins, window functions, CTEs, aggregation, data cleaning\), Python \(pandas, scikit-learn,) Tj T* (NumPy, Google Colab\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 622.2898 cm
-q
-BT 1 0 0 1 0 12.7 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Analytics & ML:) Tj /F3+0 9.5 Tf 11.1 TL ( EDA, Data Cleaning, ETL / Data Transformation, KPI Tracking, MIS Reporting, Business Insights, Feature) Tj T* (Engineering, Logistic Regression, Random Forest) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 611.1898 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Cloud & Spreadsheets:) Tj /F3+0 9.5 Tf 11.1 TL ( Microsoft Fabric, Dataflows Gen2, Copilot in Power BI, Advanced Excel \(VLOOKUP, Pivot Charts, Slicers\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 588.9898 cm
-q
-BT 1 0 0 1 0 12.7 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Also Studied:) Tj /F3+0 9.5 Tf 11.1 TL ( Statistics \(descriptive statistics, correlation, hypothesis testing\); advanced SQL \(subqueries, CASE, ROW_NUMBER,) Tj T* (RANK, LAG, LEAD\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 572.4898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 570.6898 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 555.0898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Customer Retention AI Dashboard) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (Python, SQL, Power BI) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 78.58301 .4125 m 105.8398 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 78.58301 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (GitHub) Tj 0 0 0 rg ( | Sep 2026) Tj T* -78.58301 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 532.8898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 532.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Built an end-to-end churn-prediction pipeline for 7,043 telecom customers: data cleaning, SQL-based exploratory data analysis) Tj T* (\(EDA\), feature engineering, and model training.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 510.6898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 510.6898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Compared Logistic Regression and Random Forest and selected Logistic Regression for its interpretability, achieving 84.2%) Tj T* (ROC-AUC and 80.7% accuracy.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 488.4898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 488.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Delivered a Power BI dashboard scoring each customer\001s churn risk so a retention team can prioritize outreach to the) Tj T* (highest-risk, highest-value customers.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 475.3898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (HR Analytics: Employee Attrition Dashboard) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (Power BI, DAX) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 78.58301 .4125 m 105.8398 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 78.58301 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (GitHub) Tj 0 0 0 rg ( | Sep 2026) Tj T* -78.58301 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 442.0898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 25.3 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 442.0898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 23.8 Tm /F3+0 9.5 Tf 11.1 TL (Built a six-page interactive dashboard on attrition, performance, and compensation across 1,470 employee records, with) Tj T* (custom DAX measures \(attrition rate, SWITCH-based age groups, sparkline KPI cards\) and drill-down by department, role, and) Tj T* (tenure.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 419.8898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 419.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Identified 40% attrition among Sales Representatives and 3x higher attrition among overtime employees, pointing to workload) Tj T* (caps and role-specific incentives as retention levers.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 406.7898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (GlowGrid: Skincare Analytics Dashboard) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (Power BI, Power Query) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 78.58301 .4125 m 105.8398 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 78.58301 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (GitHub) Tj 0 0 0 rg ( | Sep 2026) Tj T* -78.58301 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 384.5898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 384.5898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm -0.069439 Tw /F3+0 9.5 Tf 11.1 TL (Designed a five-page dashboard on 8,494 Sephora skincare products and 1.1M+ reviews, with all data cleaning and preparation) Tj T* 0 Tw (done in Power Query.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 362.3898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 362.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Found 71.85% of products rated 4+ stars, consistent ratings \(4.27\0024.31\) across all skin types, and a sharp rise in review volume) Tj T* (after 2017, a trend brands could use to time review solicitation and marketing.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 349.2898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (US Superstore Sales Dashboard) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (Excel, Pivot Tables) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 77.7063 .4125 m 104.9631 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 77.7063 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (GitHub) Tj 0 0 0 rg ( | Aug 2026) Tj T* -77.7063 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 327.0898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 327.0898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Analyzed 9,994 transactions \(2014\0022017\) and built an interactive Excel dashboard with KPI cards, slicers, and 8 pivot charts) Tj T* (covering YoY trends, discount impact, returns, and sales rep performance.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 304.8898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 304.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Found that sales grew 51% and Technology was the most profitable category \(17.4% margin\). Discounts above 30% caused) Tj T* (losses, a case for capping deep discounts.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 291.7898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Healthcare Data Analysis) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (MySQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 77.7063 .4125 m 104.9631 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 77.7063 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (GitHub) Tj 0 0 0 rg ( | Aug 2026) Tj T* -77.7063 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 269.5898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 269.5898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Cleaned and standardized 55,500 patient records using CONCAT/UPPER/LOWER formatting and GROUP BY/HAVING) Tj T* (deduplication; ran 7 business queries and found diabetes was the most common condition \(16.78%\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 256.4898 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .5 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (COVID-19 Global Data Analysis) Tj /F3+0 9.5 Tf 11.1 TL ( | ) Tj /F4+0 9.5 Tf 11.1 TL (Tableau) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.2756 .5 cm
-q
-.019608 .388235 .756863 RG
-n 53.68726 .4125 m 109.7224 .4125 l S
-BT 1 0 0 1 0 1.6 Tm 53.68726 0 Td 11.1 TL .019608 .388235 .756863 rg /F3+0 9.5 Tf 11.1 TL (Tableau Public) Tj 0 0 0 rg ( | Jul 2026) Tj T* -53.68726 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46 234.2898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 234.2898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Built an interactive dashboard across 187 countries \(world map; deaths, cases, and recoveries by WHO region\); US and Brazil) Tj T* (had the highest case counts.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 217.7898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (EXPERIENCE: VIRTUAL JOB SIMULATIONS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 215.9898 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 202.3898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 3.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 202.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.6 Tm /F3+0 9.5 Tf 11.1 TL (Deloitte Australia Job Simulation \(Forage, Jun 2026\): built a Tableau dashboard tracking three key metrics.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 180.1898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 60 180.1898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 12.7 Tm /F3+0 9.5 Tf 11.1 TL (Tata iQ Job Simulation \(Forage, Jun 2026\): performed EDA on credit card data, planned a Random Forest delinquency model,) Tj T* (and presented findings to executives.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 163.6898 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (CERTIFICATIONS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 161.8898 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 137.1898 cm
-q
-BT 1 0 0 1 0 12.7 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Microsoft:) Tj /F3+0 9.5 Tf 11.1 TL ( Copilot in Power BI; End-to-End Analytics with Microsoft Fabric; Building with Power BI; Discover Data Analysis;) Tj T* (Dataflows Gen2 in Fabric) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 114.9898 cm
-q
-.019608 .388235 .756863 RG
-n 439.6858 11.5125 m 482.7837 11.5125 l S
-BT 1 0 0 1 0 12.7 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Other:) Tj /F3+0 9.5 Tf 11.1 TL ( Data Analytics Essentials \(Cisco Networking Academy\); Overview of Big Data Analytics \(FutureSkills Prime\); ) Tj .019608 .388235 .756863 rg (Claude 101) Tj 0 0 0 rg  T* (\(Claude Academy, Oct 2026\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 98.48976 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 96.68976 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 83.08976 cm
-q
-BT 1 0 0 1 0 1.6 Tm 11.1 TL 0 0 0 rg /F2+0 9.5 Tf 11.1 TL (Diplomas in Computer Applications \(DCA\) and Financial Accounting \(DFA\)) Tj /F3+0 9.5 Tf 11.1 TL (, SN Infotech, 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 66.58976 cm
-q
-.121569 .219608 .392157 rg
-BT 1 0 0 1 0 1.8 Tm /F2+0 10.2 Tf 12 TL (LANGUAGES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 64.78976 cm
-q
-.8 w
-1 J
-.121569 .219608 .392157 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 51.18976 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.6 Tm /F3+0 9.5 Tf 11.1 TL (Malayalam \(Native\) | Tamil \(Speak and Understand\) | English \(Intermediate\)) Tj T* ET
-Q
-Q
- 
-
-Q
-
-endstream
 endobj
 16 0 obj
 <<
-/Length 221
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
-stream
-q
-0.0 0.0 595.276 841.89 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-BT
-1 0 0 1 155.5005 116.5898 Tm
-/F2+0-0 9.5 Tf
-11.4 TL
-(\073 Data Analytics with Generative AI \050Simplilearn SkillUp\054 Dec 2026\051) Tj
-T*
-ET
-Q
-
-endstream
 endobj
 17 0 obj
 <<
-/F1 18 0 R
-/F1-0 19 0 R
-/F2+0 20 0 R
-/F2+0-0 24 0 R
-/F3+0 28 0 R
-/F4+0 32 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 18 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-19 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-20 0 obj
-<<
 /BaseFont /AAAAAA+Carlito-Bold
 /FirstChar 0
-/FontDescriptor 21 0 R
+/FontDescriptor 19 0 R
 /LastChar 127
 /Name /F2+0
 /Subtype /TrueType
-/ToUnicode 23 0 R
+/ToUnicode 21 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 438.4766 498.0469 506.8359 729.0039 704.5898 233.3984 311.5234 311.5234 498.0469 498.0469 257.8125 306.1523 267.0898 429.6875 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 275.8789 275.8789 498.0469 498.0469 498.0469 463.3789 898.4375 605.957 560.5469 529.2969 630.3711 487.793 458.9844 637.207 630.8594 266.6016 331.0547 546.875 422.8516 874.0234 658.6914 676.2695 532.2266 686.0352 562.9883 472.6562 495.1172 652.832 591.3086 906.25 550.7812 519.5312 478.0273 324.707 429.6875 324.707 498.0469 498.0469 300.293 493.6523 536.6211 418.457 536.6211 503.418 316.4062 474.1211 536.6211 245.6055 255.3711 479.9805 245.6055 813.4766 536.6211 537.5977 536.6211 536.6211 355.4688 398.9258 346.6797 536.6211 473.1445 745.1172 459.4727 473.6328 397.4609 343.75 475.0977 343.75 498.0469 506.8359 ]
 >>
 endobj
-21 0 obj
+19 0 obj
 <<
 /Ascent 750
 /CapHeight 648.4375
 /Descent -250
 /Flags 262148
 /FontBBox [ -501.4648 -272.4609 1164.551 1019.531 ]
-/FontFile2 22 0 R
+/FontFile2 20 0 R
 /FontName /AAAAAA+Carlito-Bold
 /ItalicAngle 0
 /MissingWidth 506.8359
@@ -1323,7 +772,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-22 0 obj
+20 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 22080
@@ -1389,7 +838,7 @@ $Ç«Äù,bG…E²«&zğ¹WfèwÒİ/ùäŸwêU6á¹×ööu‡AâG×ÇFÊğGF;ÊçKù?±o 0ÉïúÌŠ…ü®.ŸßŠá†Eùİ
 JKi£óÔ!_¿ú&\o¥ı»µúi[ÚJÇ<ŸP?“0:B³êvÃÈ\9şÈûãĞËf¨Y²ØwûÑQ¸kƒß[á½Íô:<üoßøä§Ïó~Úş~*…­ó¼î¡‡7‰şIi'<İO\ ÁqJ¿™nålœ¶›×{Vë—Ñ1xo·ÍtKËòÔ‘³,_ˆì@„÷Éy®wĞ÷&s\.R	‘¸¨•MÒ·;ùû›=t,»–´¼jI¨¹´ÄrsàRı.Èğ|¶R=m¢–ì³Ö•pÌ>Z> rq]47öC«Dö{¨õÇ(;àJfÓ4<ïVı?¾E<ı™»=‡.ñÓõôãş¡3ßœş¦œË„+ƒ=mÖ³'ciw¹2Á±)ò'÷æÿ†Ù¦ãi{Be¡'42øe„_é'¸ ²½¿í	B:#Ãmg¼ø†¾¡Lê†¡32¶íŒŸÜ}ƒCäÓ?pñ<wm†ûÜÿşWŒİ
 endstream
 endobj
-23 0 obj
+21 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 673
@@ -1406,27 +855,27 @@ xœuÕËjÛP…á¹BÃ–Rìã}KÁri ƒ^hú,§†XŠ3ÈÛw//“J+°÷/¤ƒ¾Ù]ßİÜ»c;û>ºûşØnwÃfêŸ/S
 ¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ıĞğıĞğıĞğıĞğıĞğıĞğıĞğıĞğıçqŞØØvo[¨{™¦\P§•xZ<X9»¡ÛšãaÄ)ü~~U —
 endstream
 endobj
-24 0 obj
+22 0 obj
 <<
 /BaseFont /AAAAAA+Carlito-Regular
 /FirstChar 0
-/FontDescriptor 25 0 R
+/FontDescriptor 23 0 R
 /LastChar 127
 /Name /F2+0
 /Subtype /TrueType
-/ToUnicode 27 0 R
+/ToUnicode 25 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 400.8789 498.0469 506.8359 714.8438 682.1289 220.7031 303.2227 303.2227 498.0469 498.0469 249.5117 306.1523 252.4414 386.2305 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 267.5781 267.5781 498.0469 498.0469 498.0469 463.3789 894.043 578.6133 543.9453 533.2031 615.2344 488.2812 459.4727 630.8594 623.0469 251.9531 318.8477 519.5312 420.4102 854.9805 645.5078 662.1094 516.6016 672.8516 542.9688 459.4727 487.3047 641.6016 567.3828 889.6484 519.043 487.3047 468.2617 306.6406 386.2305 306.6406 498.0469 498.0469 291.0156 479.0039 525.3906 422.8516 525.3906 497.5586 305.1758 470.7031 525.3906 229.4922 239.2578 454.5898 229.4922 798.8281 525.3906 527.3438 525.3906 525.3906 348.6328 391.1133 334.9609 525.3906 451.6602 714.8438 433.1055 452.6367 395.0195 314.4531 460.4492 314.4531 498.0469 506.8359 ]
 >>
 endobj
-25 0 obj
+23 0 obj
 <<
 /Ascent 750
 /CapHeight 641.6016
 /Descent -250
 /Flags 4
 /FontBBox [ -489.2578 -258.3008 1147.949 1014.648 ]
-/FontFile2 26 0 R
+/FontFile2 24 0 R
 /FontName /AAAAAA+Carlito-Regular
 /ItalicAngle 0
 /MissingWidth 506.8359
@@ -1434,7 +883,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-26 0 obj
+24 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 20884
@@ -1499,7 +948,7 @@ J£= £½hÚŠ&Ñ~äBÂÇŠAm l2F ÅNh³Ú» ÿ½Pn‡wcBè ”“ğl/Ú÷a¤ı0ò>T‹Êàw«ĞwÚ‚­
 ™Ù£ÚO	R Ø	%‘²­ğ~5ŒĞõ?ìE4…ğ3ù¿Wşt¾€^íœÁøTæ‹2P:c®,æ›³4?•5·¸\ÙÀğù7V‹ÿh4KñÍ”XRzA%|d.0yK_ó•LZ:#ÁÍ3Åødï`6yrpFB7ÏøÈİ"·¸9?/àùãYæVğJşc€áX
 endstream
 endobj
-27 0 obj
+25 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 675
@@ -1516,27 +965,27 @@ xœ}ÕËjÛP…á¹BÃ–Rìã}KÁÒ¤z¡é8¶œbYÈö oß½¼Lr(¥{ÿB:è›íÉÍıí}¿=¶“ã~õĞÛÍ¶_İa
 ¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ıĞğıĞğıĞğıĞğıĞğıĞğıĞğıĞğı—qÙØX{¯‹huÇÜQçİx^<X9Û¾{]ŸÃ~À)üş #¤Š
 endstream
 endobj
-28 0 obj
+26 0 obj
 <<
 /BaseFont /AAAAAA+Carlito-Regular
 /FirstChar 0
-/FontDescriptor 29 0 R
+/FontDescriptor 27 0 R
 /LastChar 127
 /Name /F3+0
 /Subtype /TrueType
-/ToUnicode 31 0 R
+/ToUnicode 29 0 R
 /Type /Font
 /Widths [ 0 249.5117 498.0469 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 400.8789 498.0469 506.8359 714.8438 682.1289 220.7031 303.2227 303.2227 498.0469 498.0469 249.5117 306.1523 252.4414 386.2305 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 267.5781 267.5781 498.0469 498.0469 498.0469 463.3789 894.043 578.6133 543.9453 533.2031 615.2344 488.2812 459.4727 630.8594 623.0469 251.9531 318.8477 519.5312 420.4102 854.9805 645.5078 662.1094 516.6016 672.8516 542.9688 459.4727 487.3047 641.6016 567.3828 889.6484 519.043 487.3047 468.2617 306.6406 386.2305 306.6406 498.0469 498.0469 291.0156 479.0039 525.3906 422.8516 525.3906 497.5586 305.1758 470.7031 525.3906 229.4922 239.2578 454.5898 229.4922 798.8281 525.3906 527.3438 525.3906 525.3906 348.6328 391.1133 334.9609 525.3906 451.6602 714.8438 433.1055 452.6367 395.0195 314.4531 460.4492 314.4531 498.0469 506.8359 ]
 >>
 endobj
-29 0 obj
+27 0 obj
 <<
 /Ascent 750
 /CapHeight 641.6016
 /Descent -250
 /Flags 4
 /FontBBox [ -489.2578 -258.3008 1147.949 1014.648 ]
-/FontFile2 30 0 R
+/FontFile2 28 0 R
 /FontName /AAAAAA+Carlito-Regular
 /ItalicAngle 0
 /MissingWidth 506.8359
@@ -1544,7 +993,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-30 0 obj
+28 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 21024
@@ -1624,7 +1073,7 @@ J¡İ ¡=hÚŠ&Ğ>äDÂëŠ@­ŒA™BCĞb'´Ùí€ÿ(·Ã»¡Ç
 ãïh±mÖ)a¥† 'áR›„·;áVvHh?*`·K€lH7¼È"7~ÃĞo	¶Ñ«0ƒ·„E˜ZrüáFh·F °-B½Sè7–ƒš@±_ ÁÀ)pß˜Ğ»àrBp1%´]>rçe#áÉµy!œ“kÍ»DÃëáÚ&¬Ó°ÀáN€X”‘Â- 7İB}ĞÅy•Ìì…Q	í§©Pì„’HÙVx¿Fèüö"šBø™€üÃ«:¾Œ^íéŸÁøTú+2P:#Îæ›24?•17;ÿà8ù—Z‹ÿ£h8CñM•XRrQ%|¤/2~ysOÓE•LZ2#ÁM3EøDw&q¢FB7ÍxÉİ—DnqS~¾Œçe˜»fXÁCùÿ:Sş?
 endstream
 endobj
-31 0 obj
+29 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 684
@@ -1633,27 +1082,27 @@ stream
 xœ}ÕİjQ†ás¯b[JÑ=ë/Ò¤ô‡¦70Ñ1â(£äî»>?I7¥t@×;Ì|Àƒ5½}¸{6Çfú}Ü-ûc³Ş«±?ìNã²oúçÍ0)m³Ú,—»ó÷rÛí'Ó|ùñõpì·Ãz7™Ï›é|x8¯Í»›óõá¶_6ÇİÇ|pzéÆ÷“é·qÕ›áù?GOûıK¿í‡c3›,Íª_ç}éö_»mßLÿıŞŸS?_÷}ÓïÑËİª?ì»e?vÃs?™Ïf‹f÷‹I?¬şzVÚ+¾ó´^şêÆËÙY^‹ì’İÎÊ5ºeZª3ZµUíUGÕWU_W}Sõ§ªo«¾«úsÕ÷ºTşRªn«®ü¥ò—Ê_*©ü¥ò—Ê_*©ü¥ò—Ê_*©ü-ıí¹éÏ‘Mlú[ü-ı9²éÏ‘MlúsdÓŸ#›şÿoKlúsdÓŸ#›şÙôçÈ¦?Çd.ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿ÂoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿Áïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿ÃôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÿeC\6vÖŞÛ"ZÆ1wÔy7VÎfèßÖç~·Ç[øü’Ë¤œ
 endstream
 endobj
-32 0 obj
+30 0 obj
 <<
 /BaseFont /AAAAAA+Carlito-Italic
 /FirstChar 0
-/FontDescriptor 33 0 R
+/FontDescriptor 31 0 R
 /LastChar 127
 /Name /F4+0
 /Subtype /TrueType
-/ToUnicode 35 0 R
+/ToUnicode 33 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 400.8789 498.0469 506.8359 714.8438 682.1289 220.7031 303.2227 303.2227 498.0469 498.0469 249.5117 306.1523 252.4414 387.6953 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 267.5781 267.5781 498.0469 498.0469 498.0469 463.3789 894.043 578.6133 543.9453 522.4609 615.2344 488.2812 459.4727 630.8594 623.0469 251.9531 318.8477 519.5312 420.4102 854.9805 644.5312 654.2969 516.6016 664.0625 542.9688 452.1484 487.3047 641.6016 567.3828 890.1367 519.043 487.3047 468.2617 306.6406 384.2773 306.6406 498.0469 498.0469 291.0156 514.1602 514.1602 416.0156 514.1602 477.5391 305.1758 514.1602 514.1602 229.4922 239.2578 454.5898 229.4922 791.0156 514.1602 513.1836 514.1602 514.1602 342.7734 389.1602 334.9609 514.1602 445.8008 714.8438 433.1055 447.2656 395.0195 314.4531 460.4492 314.4531 498.0469 506.8359 ]
 >>
 endobj
-33 0 obj
+31 0 obj
 <<
 /Ascent 750
 /CapHeight 641.6016
 /Descent -250
 /Flags 68
 /FontBBox [ -425.7812 -259.7656 1111.328 1014.648 ]
-/FontFile2 34 0 R
+/FontFile2 32 0 R
 /FontName /AAAAAA+Carlito-Italic
 /ItalicAngle -7
 /MissingWidth 506.8359
@@ -1661,7 +1110,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-34 0 obj
+32 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 21100
@@ -1734,7 +1183,7 @@ hPIt›Õ¨%§¹:ùí5L¾½F<îv´rè½²¢¼,'”åg}­Oí§%¿DÎx èMšßJy„$b7ş¢@„cİ¹2Ê.
 åİ@ççdez%´ß!HC¶€ÅV¸éš‚úvè¡íØŠh&´ô'¸î!ÿñó?­/¢7»úç1>ûš”Í˜3ùº8Íïˆ›êÎ¸x’ü{®•ÿw4§øºór,Ê:¯Á‡>bç¿´¾«î¼B"Îšáºù|¢³?9Ñ?/¢ëæ½äéE‘G\ƒŸñÒqæ–yVğ ş/€Ô' 
 endstream
 endobj
-35 0 obj
+33 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 675
@@ -1743,7 +1192,7 @@ stream
 xœuÕËjÛP…á¹ŸBÃ–Rìã}KÁÒ¤z¡é(²œbÙÈÎ oß½¼Lr(­ÀŞ¿úf{z³º]ÛS3ı1î»ûşÔl¶Ãzìûç±ë›‡şq;LÊ¼Yo»ÓåîüßíÚÃdš‡ï_§~·6ûÉbÑLæÃãi|iŞ]Ÿ¯7íø´=í?®NíÓ¶{?™~×ı¸ÿÿÆıóáğÔïúáÔÌ&Ëe³î7ù©¯íá[»ë›é?½½ôëåĞ7óó}¡¸Û¯ûã¡íú±ûÉb6[6‹¸[Núaı×³2¿â™‡M÷»/ïÎòZf—ªçUKÕZµUíUGÕWUªúºêÏUßT}[õ—ªïŞºTşRùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKå/•NÿüÜôçÈ¦?G6ı9²éÏ‘MlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsdÓŸc²ú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_á7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßàwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ÿ²!.› »;ïuuÏã˜+ê¼Ï‹+g;ô¯»ó°?à~ ¤»£
 endstream
 endobj
-36 0 obj
+34 0 obj
 <<
 /Author (Sreelakshmi P S)
 /CreationDate (D\07220261016053845\05300\04700\047)
@@ -1757,7 +1206,7 @@ endobj
 >>
 endobj
 xref
-0 37
+0 35
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
@@ -1773,35 +1222,33 @@ xref
 0000002256 00000 n 
 0000002574 00000 n 
 0000002813 00000 n 
-0000017252 00000 n 
-0000030675 00000 n 
-0000030948 00000 n 
-0000031048 00000 n 
-0000031156 00000 n 
-0000031264 00000 n 
-0000032352 00000 n 
-0000032606 00000 n 
-0000046685 00000 n 
-0000047435 00000 n 
-0000048540 00000 n 
-0000048791 00000 n 
-0000062503 00000 n 
-0000063255 00000 n 
-0000064374 00000 n 
-0000064625 00000 n 
-0000078438 00000 n 
-0000079199 00000 n 
-0000080303 00000 n 
-0000080555 00000 n 
-0000094681 00000 n 
-0000095433 00000 n 
+0000017261 00000 n 
+0000017361 00000 n 
+0000017469 00000 n 
+0000017577 00000 n 
+0000018665 00000 n 
+0000018919 00000 n 
+0000032998 00000 n 
+0000033748 00000 n 
+0000034853 00000 n 
+0000035104 00000 n 
+0000048816 00000 n 
+0000049568 00000 n 
+0000050687 00000 n 
+0000050938 00000 n 
+0000064751 00000 n 
+0000065512 00000 n 
+0000066616 00000 n 
+0000066868 00000 n 
+0000080994 00000 n 
+0000081746 00000 n 
 trailer
 <<
-/Size 37
+/Size 35
 /Root 1 0 R
-/Info 36 0 R
+/Info 34 0 R
 /ID [ <b30223ccdb232319f313c4663ab60ba0> <b30223ccdb232319f313c4663ab60ba0> ]
 >>
 startxref
-95766
+82079
 %%EOF
